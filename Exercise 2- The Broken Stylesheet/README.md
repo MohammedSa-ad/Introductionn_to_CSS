@@ -1,4 +1,4 @@
-# EXERCISE 2 ANSWERS
+# Exercise 2: The Broken Stylesheet
 
 ### Errors i found;
 

@@ -1,4 +1,4 @@
-# EXERCISE 1 ANSWERS
+# Exercise 1: CSS Method Showdown
 
 ## QUESTION ONE (1)
 
@@ -10,4 +10,4 @@ I added green using external css and it does not overrides the others because it
 
 ## QUESTION THREE(3)
 
-No it is not possible because CSS uses the specificity rule to style objects with the same elements. since the inline css is orange, it use the Inline style and ignore the others because inline have the strongest specificity among the other methods of styling
+No, it is not possible because CSS uses the specificity rule to style objects with the same elements. since the inline css is orange, it use the Inline style and ignore the others because inline have the strongest specificity among the other methods of styling
